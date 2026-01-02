@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Bafira-App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" href="style.css">
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-messaging-compat.js"></script>
+
+</script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.bundle.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js" defer></script>
+  <script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("/firebase-messaging-sw.js");
+}
+</script>
+
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <img src="https://raw.githubusercontent.com/phentaminum1/Bafira/main/WhatsApp%20Image%202025-12-15%20at%2009.13.49.jpeg" class="logo">
+    <h1>Inventory Kontrol</h1>
+    <p>Produksi Tepung Serbaguna</p>
+  </header>
+
+  <!-- MENU -->
+  <nav class="menu">
+    <button onclick="go('baku')">Bahan Baku</button>
+    <button onclick="go('penunjang')">Penunjang</button>
+    <button onclick="go('masuk')">Stok Masuk</button>
+    <button onclick="go('pakai')">Pakai Bahan</button>
+    <button onclick="go('barang')">Edit Barang</button>
+    <button onclick="go('riwayat-masuk')">Riwayat Stok Masuk</button>
+    <button onclick="go('riwayat-produksi')">Riwayat Produksi</button>
+    <button onclick="go('export')">Export Data</button>
+
+  </nav>
+
+  <!-- APP (SATU HALAMAN) -->
+  <main class="content" id="app">
+    <div class="card">
+      <h2>Selamat Datang</h2>
+      <p>Silakan pilih menu untuk mulai mengontrol stok dan produksi.</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    Inventory Kontrol © 2025
+  </footer>
+
+</body>
+</html>
